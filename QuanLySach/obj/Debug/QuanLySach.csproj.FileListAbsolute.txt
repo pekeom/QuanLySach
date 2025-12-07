@@ -1,0 +1,11 @@
+D:\Project BaiTap\BaiTaptest\Project\QuanLySach\QuanLySach\bin\Debug\QuanLySach.exe.config
+D:\Project BaiTap\BaiTaptest\Project\QuanLySach\QuanLySach\bin\Debug\QuanLySach.exe
+D:\Project BaiTap\BaiTaptest\Project\QuanLySach\QuanLySach\bin\Debug\QuanLySach.pdb
+D:\Project BaiTap\BaiTaptest\Project\QuanLySach\QuanLySach\obj\Debug\QuanLySach.csproj.AssemblyReference.cache
+D:\Project BaiTap\BaiTaptest\Project\QuanLySach\QuanLySach\obj\Debug\QuanLySach.Properties.Resources.resources
+D:\Project BaiTap\BaiTaptest\Project\QuanLySach\QuanLySach\obj\Debug\QuanLySach.csproj.GenerateResource.cache
+D:\Project BaiTap\BaiTaptest\Project\QuanLySach\QuanLySach\obj\Debug\QuanLySach.csproj.CoreCompileInputs.cache
+D:\Project BaiTap\BaiTaptest\Project\QuanLySach\QuanLySach\obj\Debug\QuanLySach.exe
+D:\Project BaiTap\BaiTaptest\Project\QuanLySach\QuanLySach\obj\Debug\QuanLySach.pdb
+D:\Project BaiTap\BaiTaptest\Project\QuanLySach\QuanLySach\obj\Debug\QuanLySach.FormSach.resources
+D:\Project BaiTap\BaiTaptest\Project\QuanLySach\QuanLySach\obj\Debug\QuanLySach.csproj.ResolveComReference.cache
