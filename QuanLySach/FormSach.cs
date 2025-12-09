@@ -13,7 +13,7 @@ namespace QuanLySach
 {
     public partial class FormSach : Form
     {
-        // Gọi class DataProvider dùng chung
+
         DataProvider dtBase = new DataProvider();
 
         public FormSach()
@@ -23,42 +23,40 @@ namespace QuanLySach
 
         private void FormSach_Load(object sender, EventArgs e)
         {
-            // Khi form mở lên thì load dữ liệu ngay
+            
             LoadComboBoxLoaiSach();
             LoadDataSach();
         }
 
-        // 1. Hàm load danh sách Sách lên lưới
         void LoadDataSach()
         {
             string sql = "SELECT * FROM tbl_sach";
             dgvSach.DataSource = dtBase.ExecuteQuery(sql);
 
-            // Đặt lại tên cột cho đẹp
             dgvSach.Columns["ma_sach"].HeaderText = "Mã Sách";
             dgvSach.Columns["ten_sach"].HeaderText = "Tên Sách";
             dgvSach.Columns["tac_gia"].HeaderText = "Tác Giả";
             dgvSach.Columns["so_luong"].HeaderText = "Số Lượng";
             dgvSach.Columns["don_gia_ban"].HeaderText = "Đơn Giá";
             dgvSach.Columns["ma_loai_sach"].HeaderText = "Mã Loại";
-            dgvSach.Columns["hinh_anh"].Visible = false; // Ẩn cột hình ảnh nếu không cần
+            dgvSach.Columns["hinh_anh"].Visible = false; 
         }
 
-        // 2. Hàm load Loại Sách vào ComboBox
+        
         void LoadComboBoxLoaiSach()
         {
             string sql = "SELECT * FROM tbl_loai_sach";
             DataTable dt = dtBase.ExecuteQuery(sql);
 
             cmbLoaiSach.DataSource = dt;
-            cmbLoaiSach.DisplayMember = "ten_loai_sach"; // Hiển thị tên
-            cmbLoaiSach.ValueMember = "ma_loai_sach";   // Giá trị ngầm là mã
+            cmbLoaiSach.DisplayMember = "ten_loai_sach"; 
+            cmbLoaiSach.ValueMember = "ma_loai_sach";   
         }
 
-        // 3. Sự kiện khi click vào một dòng trên lưới -> Đổ dữ liệu lên ô nhập
+        
         private void dgvSach_CellClick(object sender, DataGridViewCellEventArgs e)
         {
-            if (e.RowIndex >= 0) // Tránh click vào tiêu đề cột
+            if (e.RowIndex >= 0) 
             {
                 DataGridViewRow row = dgvSach.Rows[e.RowIndex];
 
@@ -68,7 +66,7 @@ namespace QuanLySach
                 txtSoLuong.Text = row.Cells["so_luong"].Value.ToString();
                 txtGiaBan.Text = row.Cells["don_gia_ban"].Value.ToString();
 
-                // Chọn lại Combobox cho đúng loại
+                
                 if (row.Cells["ma_loai_sach"].Value.ToString() != "")
                 {
                     cmbLoaiSach.SelectedValue = row.Cells["ma_loai_sach"].Value;
@@ -76,27 +74,25 @@ namespace QuanLySach
             }
         }
 
-        // 4. Nút THÊM
+        
         private void btnThem_Click(object sender, EventArgs e)
         {
             if (txtTenSach.Text == "") { MessageBox.Show("Chưa nhập tên sách!"); return; }
-
-            // Lấy giá trị từ form
+            
             string ten = txtTenSach.Text;
             string tacgia = txtTacGia.Text;
             string gia = txtGiaBan.Text == "" ? "0" : txtGiaBan.Text;
             string soluong = txtSoLuong.Text == "" ? "0" : txtSoLuong.Text;
             string maloai = cmbLoaiSach.SelectedValue.ToString();
 
-            // Câu lệnh INSERT
             string sql = "INSERT INTO tbl_sach (ten_sach, tac_gia, don_gia_ban, so_luong, ma_loai_sach) " +
                          "VALUES (N'" + ten + "', N'" + tacgia + "', " + gia + ", " + soluong + ", " + maloai + ")";
 
             if (dtBase.ExecuteNonQuery(sql) > 0)
             {
                 MessageBox.Show("Thêm thành công!");
-                LoadDataSach(); // Load lại lưới
-                btnLamMoi_Click(null, null); // Xóa trắng ô nhập
+                LoadDataSach(); 
+                btnLamMoi_Click(null, null); 
             }
             else
             {
@@ -104,7 +100,6 @@ namespace QuanLySach
             }
         }
 
-        // 5. Nút SỬA
         private void btnSua_Click(object sender, EventArgs e)
         {
             if (txtMaSach.Text == "") { MessageBox.Show("Chọn sách cần sửa trước!"); return; }
@@ -131,7 +126,6 @@ namespace QuanLySach
             }
         }
 
-        // 6. Nút XÓA
         private void btnXoa_Click(object sender, EventArgs e)
         {
             if (txtMaSach.Text == "") { MessageBox.Show("Chọn sách cần xóa!"); return; }
@@ -140,11 +134,10 @@ namespace QuanLySach
             {
                 string ma = txtMaSach.Text;
 
-                // Lưu ý: Nếu sách đã có trong hóa đơn thì không xóa được (do ràng buộc khóa ngoại)
-                // Cần xử lý try-catch bên DataProvider hoặc ở đây
+                //sach co trong hoa don k xoa dc
+
                 string sql = "DELETE FROM tbl_sach WHERE ma_sach = " + ma;
 
-                // Kiểm tra kết quả
                 if (dtBase.ExecuteNonQuery(sql) > 0)
                 {
                     MessageBox.Show("Xóa thành công!");
@@ -154,7 +147,6 @@ namespace QuanLySach
             }
         }
 
-        // 7. Nút LÀM MỚI (Xóa trắng các ô nhập)
         private void btnLamMoi_Click(object sender, EventArgs e)
         {
             txtMaSach.Text = "";
@@ -165,7 +157,7 @@ namespace QuanLySach
             cmbLoaiSach.SelectedIndex = 0;
             txtTenSach.Focus();
         }
-        // --- LOGIC TÌM KIẾM ---
+
         private void txtTimKiem_TextChanged(object sender, EventArgs e)
         {
             // Sự kiện này chạy ngay lập tức khi bạn gõ phím

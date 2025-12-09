@@ -59,9 +59,11 @@ namespace QuanLySach
                         MessageBox.Show("Đăng nhập thành công!", "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Information);
 
                         // 3. Ẩn Form đăng nhập và Mở Form chính (FormMain)
-                        FormMain fMain = new FormMain();
+                        //FormMain fMain = new FormMain();
+                        FormMDI fMDI = new FormMDI();
                         this.Hide(); // Ẩn form login đi
-                        fMain.ShowDialog(); // Hiện form main
+                        //fMain.ShowDialog();
+                        fMDI.ShowDialog();// Hiện form main
 
                         // Khi FormMain đóng lại thì đóng luôn ứng dụng (để không bị chạy ngầm)
                         this.Close();

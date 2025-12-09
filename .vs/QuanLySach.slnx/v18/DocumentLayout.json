@@ -1,50 +1,74 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "D:\\Project BaiTap\\BaiTaptest\\Project\\QuanLySach\\",
+  "WorkspaceRootPath": "D:\\Project BaiTap\\QuanLySach\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{5FDC90E9-E0D3-4E2B-B884-A50A38D97B1A}|QuanLySach\\QuanLySach.csproj|d:\\project baitap\\baitaptest\\project\\quanlysach\\quanlysach\\formsach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{5FDC90E9-E0D3-4E2B-B884-A50A38D97B1A}|QuanLySach\\QuanLySach.csproj|d:\\project baitap\\quanlysach\\quanlysach\\formloaisach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FDC90E9-E0D3-4E2B-B884-A50A38D97B1A}|QuanLySach\\QuanLySach.csproj|solutionrelative:quanlysach\\formloaisach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FDC90E9-E0D3-4E2B-B884-A50A38D97B1A}|QuanLySach\\QuanLySach.csproj|d:\\project baitap\\quanlysach\\quanlysach\\formloaisach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5FDC90E9-E0D3-4E2B-B884-A50A38D97B1A}|QuanLySach\\QuanLySach.csproj|solutionrelative:quanlysach\\formloaisach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FDC90E9-E0D3-4E2B-B884-A50A38D97B1A}|QuanLySach\\QuanLySach.csproj|D:\\Project BaiTap\\QuanLySach\\quanlysach\\formsach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{5FDC90E9-E0D3-4E2B-B884-A50A38D97B1A}|QuanLySach\\QuanLySach.csproj|solutionrelative:quanlysach\\formsach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5FDC90E9-E0D3-4E2B-B884-A50A38D97B1A}|QuanLySach\\QuanLySach.csproj|d:\\project baitap\\baitaptest\\project\\quanlysach\\quanlysach\\formsach.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5FDC90E9-E0D3-4E2B-B884-A50A38D97B1A}|QuanLySach\\QuanLySach.csproj|solutionrelative:quanlysach\\formsach.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5FDC90E9-E0D3-4E2B-B884-A50A38D97B1A}|QuanLySach\\QuanLySach.csproj|d:\\project baitap\\baitaptest\\project\\quanlysach\\quanlysach\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5FDC90E9-E0D3-4E2B-B884-A50A38D97B1A}|QuanLySach\\QuanLySach.csproj|solutionrelative:quanlysach\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5FDC90E9-E0D3-4E2B-B884-A50A38D97B1A}|QuanLySach\\QuanLySach.csproj|d:\\project baitap\\baitaptest\\project\\quanlysach\\quanlysach\\formsach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{5FDC90E9-E0D3-4E2B-B884-A50A38D97B1A}|QuanLySach\\QuanLySach.csproj|d:\\project baitap\\quanlysach\\quanlysach\\formsach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{5FDC90E9-E0D3-4E2B-B884-A50A38D97B1A}|QuanLySach\\QuanLySach.csproj|solutionrelative:quanlysach\\formsach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5FDC90E9-E0D3-4E2B-B884-A50A38D97B1A}|QuanLySach\\QuanLySach.csproj|d:\\project baitap\\baitaptest\\project\\quanlysach\\quanlysach\\formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5FDC90E9-E0D3-4E2B-B884-A50A38D97B1A}|QuanLySach\\QuanLySach.csproj|solutionrelative:quanlysach\\formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{5FDC90E9-E0D3-4E2B-B884-A50A38D97B1A}|QuanLySach\\QuanLySach.csproj|d:\\project baitap\\quanlysach\\quanlysach\\formloaisach.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FDC90E9-E0D3-4E2B-B884-A50A38D97B1A}|QuanLySach\\QuanLySach.csproj|solutionrelative:quanlysach\\formloaisach.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5FDC90E9-E0D3-4E2B-B884-A50A38D97B1A}|QuanLySach\\QuanLySach.csproj|d:\\project baitap\\baitaptest\\project\\quanlysach\\quanlysach\\dataprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5FDC90E9-E0D3-4E2B-B884-A50A38D97B1A}|QuanLySach\\QuanLySach.csproj|solutionrelative:quanlysach\\dataprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{5FDC90E9-E0D3-4E2B-B884-A50A38D97B1A}|QuanLySach\\QuanLySach.csproj|D:\\Project BaiTap\\QuanLySach\\quanlysach\\formmdi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FDC90E9-E0D3-4E2B-B884-A50A38D97B1A}|QuanLySach\\QuanLySach.csproj|solutionrelative:quanlysach\\formmdi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5FDC90E9-E0D3-4E2B-B884-A50A38D97B1A}|QuanLySach\\QuanLySach.csproj|d:\\project baitap\\baitaptest\\project\\quanlysach\\quanlysach\\formmain.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5FDC90E9-E0D3-4E2B-B884-A50A38D97B1A}|QuanLySach\\QuanLySach.csproj|solutionrelative:quanlysach\\formmain.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{5FDC90E9-E0D3-4E2B-B884-A50A38D97B1A}|QuanLySach\\QuanLySach.csproj|D:\\Project BaiTap\\QuanLySach\\quanlysach\\formmdi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5FDC90E9-E0D3-4E2B-B884-A50A38D97B1A}|QuanLySach\\QuanLySach.csproj|solutionrelative:quanlysach\\formmdi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5FDC90E9-E0D3-4E2B-B884-A50A38D97B1A}|QuanLySach\\QuanLySach.csproj|d:\\project baitap\\baitaptest\\project\\quanlysach\\quanlysach\\formlogin.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5FDC90E9-E0D3-4E2B-B884-A50A38D97B1A}|QuanLySach\\QuanLySach.csproj|solutionrelative:quanlysach\\formlogin.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{5FDC90E9-E0D3-4E2B-B884-A50A38D97B1A}|QuanLySach\\QuanLySach.csproj|D:\\Project BaiTap\\QuanLySach\\quanlysach\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FDC90E9-E0D3-4E2B-B884-A50A38D97B1A}|QuanLySach\\QuanLySach.csproj|solutionrelative:quanlysach\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5FDC90E9-E0D3-4E2B-B884-A50A38D97B1A}|QuanLySach\\QuanLySach.csproj|d:\\project baitap\\baitaptest\\project\\quanlysach\\quanlysach\\formlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{5FDC90E9-E0D3-4E2B-B884-A50A38D97B1A}|QuanLySach\\QuanLySach.csproj|D:\\Project BaiTap\\QuanLySach\\quanlysach\\formlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{5FDC90E9-E0D3-4E2B-B884-A50A38D97B1A}|QuanLySach\\QuanLySach.csproj|solutionrelative:quanlysach\\formlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5FDC90E9-E0D3-4E2B-B884-A50A38D97B1A}|QuanLySach\\QuanLySach.csproj|d:\\project baitap\\baitaptest\\project\\quanlysach\\quanlysach\\formlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{5FDC90E9-E0D3-4E2B-B884-A50A38D97B1A}|QuanLySach\\QuanLySach.csproj|D:\\Project BaiTap\\QuanLySach\\quanlysach\\formlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{5FDC90E9-E0D3-4E2B-B884-A50A38D97B1A}|QuanLySach\\QuanLySach.csproj|solutionrelative:quanlysach\\formlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5FDC90E9-E0D3-4E2B-B884-A50A38D97B1A}|QuanLySach\\QuanLySach.csproj|d:\\project baitap\\baitaptest\\project\\quanlysach\\quanlysach\\formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{5FDC90E9-E0D3-4E2B-B884-A50A38D97B1A}|QuanLySach\\QuanLySach.csproj|D:\\Project BaiTap\\QuanLySach\\quanlysach\\formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{5FDC90E9-E0D3-4E2B-B884-A50A38D97B1A}|QuanLySach\\QuanLySach.csproj|solutionrelative:quanlysach\\formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FDC90E9-E0D3-4E2B-B884-A50A38D97B1A}|QuanLySach\\QuanLySach.csproj|D:\\Project BaiTap\\QuanLySach\\quanlysach\\formmdi.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FDC90E9-E0D3-4E2B-B884-A50A38D97B1A}|QuanLySach\\QuanLySach.csproj|solutionrelative:quanlysach\\formmdi.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FDC90E9-E0D3-4E2B-B884-A50A38D97B1A}|QuanLySach\\QuanLySach.csproj|D:\\Project BaiTap\\QuanLySach\\quanlysach\\formsach.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FDC90E9-E0D3-4E2B-B884-A50A38D97B1A}|QuanLySach\\QuanLySach.csproj|solutionrelative:quanlysach\\formsach.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FDC90E9-E0D3-4E2B-B884-A50A38D97B1A}|QuanLySach\\QuanLySach.csproj|D:\\Project BaiTap\\QuanLySach\\quanlysach\\formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FDC90E9-E0D3-4E2B-B884-A50A38D97B1A}|QuanLySach\\QuanLySach.csproj|solutionrelative:quanlysach\\formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FDC90E9-E0D3-4E2B-B884-A50A38D97B1A}|QuanLySach\\QuanLySach.csproj|D:\\Project BaiTap\\QuanLySach\\quanlysach\\dataprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FDC90E9-E0D3-4E2B-B884-A50A38D97B1A}|QuanLySach\\QuanLySach.csproj|solutionrelative:quanlysach\\dataprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FDC90E9-E0D3-4E2B-B884-A50A38D97B1A}|QuanLySach\\QuanLySach.csproj|D:\\Project BaiTap\\QuanLySach\\quanlysach\\formmain.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FDC90E9-E0D3-4E2B-B884-A50A38D97B1A}|QuanLySach\\QuanLySach.csproj|solutionrelative:quanlysach\\formmain.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FDC90E9-E0D3-4E2B-B884-A50A38D97B1A}|QuanLySach\\QuanLySach.csproj|D:\\Project BaiTap\\QuanLySach\\quanlysach\\formlogin.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FDC90E9-E0D3-4E2B-B884-A50A38D97B1A}|QuanLySach\\QuanLySach.csproj|solutionrelative:quanlysach\\formlogin.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -54,7 +78,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Bookmark",
@@ -62,37 +86,49 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "FormSach.cs",
-              "DocumentMoniker": "D:\\Project BaiTap\\BaiTaptest\\Project\\QuanLySach\\QuanLySach\\FormSach.cs",
-              "RelativeDocumentMoniker": "QuanLySach\\FormSach.cs",
-              "ToolTip": "D:\\Project BaiTap\\BaiTaptest\\Project\\QuanLySach\\QuanLySach\\FormSach.cs",
-              "RelativeToolTip": "QuanLySach\\FormSach.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFUAAAArAAAAAAAAAA==",
+              "DocumentIndex": 4,
+              "Title": "FormLoaiSach.Designer.cs",
+              "DocumentMoniker": "D:\\Project BaiTap\\QuanLySach\\QuanLySach\\FormLoaiSach.Designer.cs",
+              "RelativeDocumentMoniker": "QuanLySach\\FormLoaiSach.Designer.cs",
+              "ToolTip": "D:\\Project BaiTap\\QuanLySach\\QuanLySach\\FormLoaiSach.Designer.cs",
+              "RelativeToolTip": "QuanLySach\\FormLoaiSach.Designer.cs",
+              "ViewState": "AgIAAJYAAAAAAAAAAAAmwLYAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-07T12:22:49.795Z",
+              "WhenOpened": "2025-12-09T00:57:51.864Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FormLoaiSach.cs",
+              "DocumentMoniker": "D:\\Project BaiTap\\QuanLySach\\QuanLySach\\FormLoaiSach.cs",
+              "RelativeDocumentMoniker": "QuanLySach\\FormLoaiSach.cs",
+              "ToolTip": "D:\\Project BaiTap\\QuanLySach\\QuanLySach\\FormLoaiSach.cs",
+              "RelativeToolTip": "QuanLySach\\FormLoaiSach.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAgwHYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T00:57:36.068Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "FormSach.Designer.cs",
-              "DocumentMoniker": "D:\\Project BaiTap\\BaiTaptest\\Project\\QuanLySach\\QuanLySach\\FormSach.Designer.cs",
-              "RelativeDocumentMoniker": "QuanLySach\\FormSach.Designer.cs",
-              "ToolTip": "D:\\Project BaiTap\\BaiTaptest\\Project\\QuanLySach\\QuanLySach\\FormSach.Designer.cs",
-              "RelativeToolTip": "QuanLySach\\FormSach.Designer.cs",
-              "ViewState": "AgIAAGQAAAAAAAAAAAAqwHEAAABKAAAAAAAAAA==",
+              "Title": "FormLoaiSach.cs [Design]",
+              "DocumentMoniker": "D:\\Project BaiTap\\QuanLySach\\QuanLySach\\FormLoaiSach.cs",
+              "RelativeDocumentMoniker": "QuanLySach\\FormLoaiSach.cs",
+              "ToolTip": "D:\\Project BaiTap\\QuanLySach\\QuanLySach\\FormLoaiSach.cs [Design]",
+              "RelativeToolTip": "QuanLySach\\FormLoaiSach.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-07T12:22:34.178Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-09T00:57:20.994Z",
+              "EditorCaption": " [Design]"
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
               "Title": "FormSach.cs [Design]",
-              "DocumentMoniker": "D:\\Project BaiTap\\BaiTaptest\\Project\\QuanLySach\\QuanLySach\\FormSach.cs",
+              "DocumentMoniker": "D:\\Project BaiTap\\QuanLySach\\QuanLySach\\FormSach.cs",
               "RelativeDocumentMoniker": "QuanLySach\\FormSach.cs",
-              "ToolTip": "D:\\Project BaiTap\\BaiTaptest\\Project\\QuanLySach\\QuanLySach\\FormSach.cs [Design]",
+              "ToolTip": "D:\\Project BaiTap\\QuanLySach\\QuanLySach\\FormSach.cs [Design]",
               "RelativeToolTip": "QuanLySach\\FormSach.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-07T12:22:21.199Z",
@@ -100,89 +136,49 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "FormMain.cs",
-              "DocumentMoniker": "D:\\Project BaiTap\\BaiTaptest\\Project\\QuanLySach\\QuanLySach\\FormMain.cs",
-              "RelativeDocumentMoniker": "QuanLySach\\FormMain.cs",
-              "ToolTip": "D:\\Project BaiTap\\BaiTaptest\\Project\\QuanLySach\\QuanLySach\\FormMain.cs",
-              "RelativeToolTip": "QuanLySach\\FormMain.cs",
-              "ViewState": "AgIAACgAAAAAAAAAAAAQwDwAAAAzAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-07T12:17:49.034Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "FormMain.Designer.cs",
-              "DocumentMoniker": "D:\\Project BaiTap\\BaiTaptest\\Project\\QuanLySach\\QuanLySach\\FormMain.Designer.cs",
-              "RelativeDocumentMoniker": "QuanLySach\\FormMain.Designer.cs",
-              "ToolTip": "D:\\Project BaiTap\\BaiTaptest\\Project\\QuanLySach\\QuanLySach\\FormMain.Designer.cs",
-              "RelativeToolTip": "QuanLySach\\FormMain.Designer.cs",
-              "ViewState": "AgIAAD0AAAAAAAAAAAAmwGEAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-07T12:17:24.984Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "Program.cs",
-              "DocumentMoniker": "D:\\Project BaiTap\\BaiTaptest\\Project\\QuanLySach\\QuanLySach\\Program.cs",
-              "RelativeDocumentMoniker": "QuanLySach\\Program.cs",
-              "ToolTip": "D:\\Project BaiTap\\BaiTaptest\\Project\\QuanLySach\\QuanLySach\\Program.cs",
-              "RelativeToolTip": "QuanLySach\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAiwBYAAAAAAAAAAAAAAA==",
+              "Title": "FormSach.cs",
+              "DocumentMoniker": "D:\\Project BaiTap\\QuanLySach\\QuanLySach\\FormSach.cs",
+              "RelativeDocumentMoniker": "QuanLySach\\FormSach.cs",
+              "ToolTip": "D:\\Project BaiTap\\QuanLySach\\QuanLySach\\FormSach.cs",
+              "RelativeToolTip": "QuanLySach\\FormSach.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAASwA8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-07T10:11:43.002Z",
+              "WhenOpened": "2025-12-07T12:22:49.795Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
-              "Title": "DataProvider.cs",
-              "DocumentMoniker": "D:\\Project BaiTap\\BaiTaptest\\Project\\QuanLySach\\QuanLySach\\DataProvider.cs",
-              "RelativeDocumentMoniker": "QuanLySach\\DataProvider.cs",
-              "ToolTip": "D:\\Project BaiTap\\BaiTaptest\\Project\\QuanLySach\\QuanLySach\\DataProvider.cs",
-              "RelativeToolTip": "QuanLySach\\DataProvider.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAcwDcAAAAJAAAAAAAAAA==",
+              "Title": "FormMDI.cs",
+              "DocumentMoniker": "D:\\Project BaiTap\\QuanLySach\\QuanLySach\\FormMDI.cs",
+              "RelativeDocumentMoniker": "QuanLySach\\FormMDI.cs",
+              "ToolTip": "D:\\Project BaiTap\\QuanLySach\\QuanLySach\\FormMDI.cs",
+              "RelativeToolTip": "QuanLySach\\FormMDI.cs",
+              "ViewState": "AgIAAGIAAAAAAAAAAAD4v3IAAAA2AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-07T12:15:31.674Z",
+              "WhenOpened": "2025-12-07T16:26:00.616Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "FormLogin.cs",
-              "DocumentMoniker": "D:\\Project BaiTap\\BaiTaptest\\Project\\QuanLySach\\QuanLySach\\FormLogin.cs",
-              "RelativeDocumentMoniker": "QuanLySach\\FormLogin.cs",
-              "ToolTip": "D:\\Project BaiTap\\BaiTaptest\\Project\\QuanLySach\\QuanLySach\\FormLogin.cs",
-              "RelativeToolTip": "QuanLySach\\FormLogin.cs",
-              "ViewState": "AgIAAA4AAAAAAAAAAAAxwAwAAAAUAAAAAAAAAA==",
+              "DocumentIndex": 6,
+              "Title": "FormMDI.cs [Design]",
+              "DocumentMoniker": "D:\\Project BaiTap\\QuanLySach\\QuanLySach\\FormMDI.cs",
+              "RelativeDocumentMoniker": "QuanLySach\\FormMDI.cs",
+              "ToolTip": "D:\\Project BaiTap\\QuanLySach\\QuanLySach\\FormMDI.cs [Design]",
+              "RelativeToolTip": "QuanLySach\\FormMDI.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-07T10:11:04.464Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "FormLogin.Designer.cs",
-              "DocumentMoniker": "D:\\Project BaiTap\\BaiTaptest\\Project\\QuanLySach\\QuanLySach\\FormLogin.Designer.cs",
-              "RelativeDocumentMoniker": "QuanLySach\\FormLogin.Designer.cs",
-              "ToolTip": "D:\\Project BaiTap\\BaiTaptest\\Project\\QuanLySach\\QuanLySach\\FormLogin.Designer.cs",
-              "RelativeToolTip": "QuanLySach\\FormLogin.Designer.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIcAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-07T10:10:37.76Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-07T15:54:07.269Z",
+              "EditorCaption": " [Design]"
             },
             {
               "$type": "Document",
               "DocumentIndex": 9,
               "Title": "FormLogin.cs [Design]",
-              "DocumentMoniker": "D:\\Project BaiTap\\BaiTaptest\\Project\\QuanLySach\\QuanLySach\\FormLogin.cs",
+              "DocumentMoniker": "D:\\Project BaiTap\\QuanLySach\\QuanLySach\\FormLogin.cs",
               "RelativeDocumentMoniker": "QuanLySach\\FormLogin.cs",
-              "ToolTip": "D:\\Project BaiTap\\BaiTaptest\\Project\\QuanLySach\\QuanLySach\\FormLogin.cs [Design]",
+              "ToolTip": "D:\\Project BaiTap\\QuanLySach\\QuanLySach\\FormLogin.cs [Design]",
               "RelativeToolTip": "QuanLySach\\FormLogin.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-07T10:10:34.102Z",
@@ -190,15 +186,114 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FormLogin.cs",
+              "DocumentMoniker": "D:\\Project BaiTap\\QuanLySach\\QuanLySach\\FormLogin.cs",
+              "RelativeDocumentMoniker": "QuanLySach\\FormLogin.cs",
+              "ToolTip": "D:\\Project BaiTap\\QuanLySach\\QuanLySach\\FormLogin.cs",
+              "RelativeToolTip": "QuanLySach\\FormLogin.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAQwEEAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T10:11:04.464Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Project BaiTap\\QuanLySach\\QuanLySach\\Program.cs",
+              "RelativeDocumentMoniker": "QuanLySach\\Program.cs",
+              "ToolTip": "D:\\Project BaiTap\\QuanLySach\\QuanLySach\\Program.cs",
+              "RelativeToolTip": "QuanLySach\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T10:11:43.002Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 10,
               "Title": "FormMain.cs [Design]",
-              "DocumentMoniker": "D:\\Project BaiTap\\BaiTaptest\\Project\\QuanLySach\\QuanLySach\\FormMain.cs",
+              "DocumentMoniker": "D:\\Project BaiTap\\QuanLySach\\QuanLySach\\FormMain.cs",
               "RelativeDocumentMoniker": "QuanLySach\\FormMain.cs",
-              "ToolTip": "D:\\Project BaiTap\\BaiTaptest\\Project\\QuanLySach\\QuanLySach\\FormMain.cs [Design]",
+              "ToolTip": "D:\\Project BaiTap\\QuanLySach\\QuanLySach\\FormMain.cs [Design]",
               "RelativeToolTip": "QuanLySach\\FormMain.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-07T10:10:16.025Z",
-              "EditorCaption": " [Design]"
+              "WhenOpened": "2025-12-07T10:10:16.025Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FormMDI.Designer.cs",
+              "DocumentMoniker": "D:\\Project BaiTap\\QuanLySach\\QuanLySach\\FormMDI.Designer.cs",
+              "RelativeDocumentMoniker": "QuanLySach\\FormMDI.Designer.cs",
+              "ToolTip": "D:\\Project BaiTap\\QuanLySach\\QuanLySach\\FormMDI.Designer.cs",
+              "RelativeToolTip": "QuanLySach\\FormMDI.Designer.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAWwGEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T16:28:37.035Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "FormMain.cs",
+              "DocumentMoniker": "D:\\Project BaiTap\\QuanLySach\\QuanLySach\\FormMain.cs",
+              "RelativeDocumentMoniker": "QuanLySach\\FormMain.cs",
+              "ToolTip": "D:\\Project BaiTap\\QuanLySach\\QuanLySach\\FormMain.cs",
+              "RelativeToolTip": "QuanLySach\\FormMain.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAQwDwAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T12:17:49.034Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FormSach.Designer.cs",
+              "DocumentMoniker": "D:\\Project BaiTap\\QuanLySach\\QuanLySach\\FormSach.Designer.cs",
+              "RelativeDocumentMoniker": "QuanLySach\\FormSach.Designer.cs",
+              "ToolTip": "D:\\Project BaiTap\\QuanLySach\\QuanLySach\\FormSach.Designer.cs",
+              "RelativeToolTip": "QuanLySach\\FormSach.Designer.cs",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAqwHEAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T12:22:34.178Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "FormMain.Designer.cs",
+              "DocumentMoniker": "D:\\Project BaiTap\\QuanLySach\\QuanLySach\\FormMain.Designer.cs",
+              "RelativeDocumentMoniker": "QuanLySach\\FormMain.Designer.cs",
+              "ToolTip": "D:\\Project BaiTap\\QuanLySach\\QuanLySach\\FormMain.Designer.cs",
+              "RelativeToolTip": "QuanLySach\\FormMain.Designer.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAmwGEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T12:17:24.984Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DataProvider.cs",
+              "DocumentMoniker": "D:\\Project BaiTap\\QuanLySach\\QuanLySach\\DataProvider.cs",
+              "RelativeDocumentMoniker": "QuanLySach\\DataProvider.cs",
+              "ToolTip": "D:\\Project BaiTap\\QuanLySach\\QuanLySach\\DataProvider.cs",
+              "RelativeToolTip": "QuanLySach\\DataProvider.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAcwDcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T12:15:31.674Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "FormLogin.Designer.cs",
+              "DocumentMoniker": "D:\\Project BaiTap\\QuanLySach\\QuanLySach\\FormLogin.Designer.cs",
+              "RelativeDocumentMoniker": "QuanLySach\\FormLogin.Designer.cs",
+              "ToolTip": "D:\\Project BaiTap\\QuanLySach\\QuanLySach\\FormLogin.Designer.cs",
+              "RelativeToolTip": "QuanLySach\\FormLogin.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T10:10:37.76Z",
+              "EditorCaption": ""
             }
           ]
         }
