@@ -26,6 +26,12 @@ namespace QuanLySach
             
             LoadComboBoxLoaiSach();
             LoadDataSach();
+            txtSoLuong.Text = "0";
+            txtSoLuong.Enabled = false; // Khóa ô nhập số lượng
+
+            // Mở khóa ô Mã sách để nhập tay
+            txtMaSach.ReadOnly = false;
+            txtMaSach.BackColor = System.Drawing.Color.White;
         }
 
         void LoadDataSach()
@@ -74,8 +80,8 @@ namespace QuanLySach
             }
         }
 
-        
-        private void btnThem_Click(object sender, EventArgs e)
+
+        /*private void btnThem_Click(object sender, EventArgs e)
         {
             if (txtTenSach.Text == "") { MessageBox.Show("Chưa nhập tên sách!"); return; }
             
@@ -100,6 +106,49 @@ namespace QuanLySach
             }
         }
 
+*/
+
+        private void btnThem_Click(object sender, EventArgs e)
+        {
+            // 1. Kiểm tra nhập liệu
+            if (txtMaSach.Text == "" || txtTenSach.Text == "")
+            {
+                MessageBox.Show("Vui lòng nhập Mã sách và Tên sách!");
+                return;
+            }
+
+            // 2. YÊU CẦU: Kiểm tra trùng MÃ SÁCH (Vì mã nhập tay có thể bị trùng)
+            DataTable dtCheckMa = dtBase.ExecuteQuery("SELECT * FROM tbl_sach WHERE ma_sach = " + txtMaSach.Text);
+            if (dtCheckMa.Rows.Count > 0)
+            {
+                MessageBox.Show("Mã sách này đã tồn tại! Vui lòng chọn mã khác.");
+                return;
+            }
+
+            // 3. YÊU CẦU: Kiểm tra trùng TÊN SÁCH
+            string tenSach = txtTenSach.Text.Trim();
+            DataTable dtCheckTen = dtBase.ExecuteQuery("SELECT * FROM tbl_sach WHERE ten_sach = N'" + tenSach + "'");
+            if (dtCheckTen.Rows.Count > 0)
+            {
+                MessageBox.Show("Tên sách này đã tồn tại trong kho! Vui lòng kiểm tra lại.");
+                return;
+            }
+
+            // 4. Thêm sách (Số lượng mặc định luôn là 0)
+            string sql = string.Format("INSERT INTO tbl_sach (ma_sach, ten_sach, tac_gia, don_gia_ban, so_luong, ma_loai_sach) VALUES ({0}, N'{1}', N'{2}', {3}, 0, {4})",
+                         txtMaSach.Text,
+                         txtTenSach.Text,
+                         txtTacGia.Text,
+                         (txtGiaBan.Text == "" ? "0" : txtGiaBan.Text),
+                         cmbLoaiSach.SelectedValue);
+
+            if (dtBase.ExecuteNonQuery(sql) > 0)
+            {
+                MessageBox.Show("Thêm sách mới thành công (Số lượng tồn: 0)");
+                LoadDataSach();
+                btnLamMoi_Click(null, null);
+            }
+        }
         private void btnSua_Click(object sender, EventArgs e)
         {
             if (txtMaSach.Text == "") { MessageBox.Show("Chọn sách cần sửa trước!"); return; }

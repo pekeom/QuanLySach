@@ -22,3 +22,6 @@ D:\Project BaiTap\QuanLySach\QuanLySach\obj\Debug\QuanLySach.csproj.CoreCompileI
 D:\Project BaiTap\QuanLySach\QuanLySach\obj\Debug\QuanLySach.exe
 D:\Project BaiTap\QuanLySach\QuanLySach\obj\Debug\QuanLySach.pdb
 D:\Project BaiTap\QuanLySach\QuanLySach\obj\Debug\QuanLySach.FormLoaiSach.resources
+D:\Project BaiTap\QuanLySach\QuanLySach\obj\Debug\QuanLySach.FormMain.resources
+D:\Project BaiTap\QuanLySach\QuanLySach\obj\Debug\QuanLySach.FormNhapKho.resources
+D:\Project BaiTap\QuanLySach\QuanLySach\obj\Debug\QuanLySach.FormPhieuNhap.resources

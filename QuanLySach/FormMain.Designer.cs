@@ -21,55 +21,83 @@
             this.mnQLLoaiSach = new System.Windows.Forms.ToolStripMenuItem();
             this.mnQLHoaDon = new System.Windows.Forms.ToolStripMenuItem();
             this.panelMain = new System.Windows.Forms.Panel();
-
             this.menuStrip1.SuspendLayout();
             this.SuspendLayout();
-
-            // MenuStrip
+            // 
+            // menuStrip1
+            // 
+            this.menuStrip1.ImageScalingSize = new System.Drawing.Size(20, 20);
             this.menuStrip1.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.mnHeThong,
             this.mnQuanLy});
             this.menuStrip1.Location = new System.Drawing.Point(0, 0);
             this.menuStrip1.Name = "menuStrip1";
-            this.menuStrip1.Size = new System.Drawing.Size(800, 28);
+            this.menuStrip1.Size = new System.Drawing.Size(800, 30);
             this.menuStrip1.TabIndex = 0;
             this.menuStrip1.Text = "menuStrip1";
-
-            // Menu Hệ Thống
-            this.mnHeThong.Text = "Hệ thống";
+            // 
+            // mnHeThong
+            // 
             this.mnHeThong.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.mnDangXuat,
             this.mnThoat});
-
+            this.mnHeThong.Name = "mnHeThong";
+            this.mnHeThong.Size = new System.Drawing.Size(85, 26);
+            this.mnHeThong.Text = "Hệ thống";
+            // 
+            // mnDangXuat
+            // 
+            this.mnDangXuat.Name = "mnDangXuat";
+            this.mnDangXuat.Size = new System.Drawing.Size(224, 26);
             this.mnDangXuat.Text = "Đăng xuất";
             this.mnDangXuat.Click += new System.EventHandler(this.mnDangXuat_Click);
-
+            // 
+            // mnThoat
+            // 
+            this.mnThoat.Name = "mnThoat";
+            this.mnThoat.Size = new System.Drawing.Size(224, 26);
             this.mnThoat.Text = "Thoát";
             this.mnThoat.Click += new System.EventHandler(this.mnThoat_Click);
-
-            // Menu Quản Lý
-            this.mnQuanLy.Text = "Quản lý";
+            // 
+            // mnQuanLy
+            // 
             this.mnQuanLy.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.mnQLSach,
             this.mnQLLoaiSach,
             this.mnQLHoaDon});
-
+            this.mnQuanLy.Name = "mnQuanLy";
+            this.mnQuanLy.Size = new System.Drawing.Size(73, 26);
+            this.mnQuanLy.Text = "Quản lý";
+            // 
+            // mnQLSach
+            // 
+            this.mnQLSach.Name = "mnQLSach";
+            this.mnQLSach.Size = new System.Drawing.Size(224, 26);
             this.mnQLSach.Text = "Sách";
             this.mnQLSach.Click += new System.EventHandler(this.mnQLSach_Click);
-
+            // 
+            // mnQLLoaiSach
+            // 
+            this.mnQLLoaiSach.Name = "mnQLLoaiSach";
+            this.mnQLLoaiSach.Size = new System.Drawing.Size(224, 26);
             this.mnQLLoaiSach.Text = "Loại Sách";
+            // 
+            // mnQLHoaDon
+            // 
+            this.mnQLHoaDon.Name = "mnQLHoaDon";
+            this.mnQLHoaDon.Size = new System.Drawing.Size(224, 26);
             this.mnQLHoaDon.Text = "Hóa Đơn Bán";
-
-            // Panel Main
+            // 
+            // panelMain
+            // 
             this.panelMain.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.panelMain.Location = new System.Drawing.Point(0, 28);
+            this.panelMain.Location = new System.Drawing.Point(0, 30);
             this.panelMain.Name = "panelMain";
-            this.panelMain.Size = new System.Drawing.Size(800, 422);
+            this.panelMain.Size = new System.Drawing.Size(800, 420);
             this.panelMain.TabIndex = 1;
-            // Background Image nếu thích
-            // this.panelMain.BackgroundImage = Image.FromFile("duong_dan_anh.jpg"); 
-
+            // 
             // FormMain
+            // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(800, 450);
@@ -78,11 +106,12 @@
             this.MainMenuStrip = this.menuStrip1;
             this.Name = "FormMain";
             this.Text = "Phần Mềm Quản Lý Sách";
-            this.WindowState = System.Windows.Forms.FormWindowState.Maximized; // Mở toàn màn hình
+            this.WindowState = System.Windows.Forms.FormWindowState.Maximized;
             this.menuStrip1.ResumeLayout(false);
             this.menuStrip1.PerformLayout();
             this.ResumeLayout(false);
             this.PerformLayout();
+
         }
 
         private System.Windows.Forms.MenuStrip menuStrip1;
