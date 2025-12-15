@@ -25,3 +25,39 @@ D:\Project BaiTap\QuanLySach\QuanLySach\obj\Debug\QuanLySach.FormLoaiSach.resour
 D:\Project BaiTap\QuanLySach\QuanLySach\obj\Debug\QuanLySach.FormMain.resources
 D:\Project BaiTap\QuanLySach\QuanLySach\obj\Debug\QuanLySach.FormNhapKho.resources
 D:\Project BaiTap\QuanLySach\QuanLySach\obj\Debug\QuanLySach.FormPhieuNhap.resources
+D:\QuanLyBanSach\project\QuanLySach\QuanLySach\bin\Debug\QuanLySach.exe.config
+D:\QuanLyBanSach\project\QuanLySach\QuanLySach\bin\Debug\QuanLySach.exe
+D:\QuanLyBanSach\project\QuanLySach\QuanLySach\bin\Debug\QuanLySach.pdb
+D:\QuanLyBanSach\project\QuanLySach\QuanLySach\obj\Debug\QuanLySach.csproj.AssemblyReference.cache
+D:\QuanLyBanSach\project\QuanLySach\QuanLySach\obj\Debug\QuanLySach.csproj.ResolveComReference.cache
+D:\QuanLyBanSach\project\QuanLySach\QuanLySach\obj\Debug\QuanLySach.FormLoaiSach.resources
+D:\QuanLyBanSach\project\QuanLySach\QuanLySach\obj\Debug\QuanLySach.FormMain.resources
+D:\QuanLyBanSach\project\QuanLySach\QuanLySach\obj\Debug\QuanLySach.FormMDI.resources
+D:\QuanLyBanSach\project\QuanLySach\QuanLySach\obj\Debug\QuanLySach.FormNhapKho.resources
+D:\QuanLyBanSach\project\QuanLySach\QuanLySach\obj\Debug\QuanLySach.FormPhieuNhap.resources
+D:\QuanLyBanSach\project\QuanLySach\QuanLySach\obj\Debug\QuanLySach.FormSach.resources
+D:\QuanLyBanSach\project\QuanLySach\QuanLySach\obj\Debug\QuanLySach.Properties.Resources.resources
+D:\QuanLyBanSach\project\QuanLySach\QuanLySach\obj\Debug\QuanLySach.csproj.GenerateResource.cache
+D:\QuanLyBanSach\project\QuanLySach\QuanLySach\obj\Debug\QuanLySach.csproj.CoreCompileInputs.cache
+D:\QuanLyBanSach\project\QuanLySach\QuanLySach\obj\Debug\QuanLySach.exe
+D:\QuanLyBanSach\project\QuanLySach\QuanLySach\obj\Debug\QuanLySach.pdb
+D:\QuanLyBanSach\project\QuanLySach\QuanLySach\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+D:\QuanLyBanSach\project\QuanLySach\QuanLySach\bin\Debug\CrystalDecisions.ReportSource.dll
+D:\QuanLyBanSach\project\QuanLySach\QuanLySach\bin\Debug\CrystalDecisions.Shared.dll
+D:\QuanLyBanSach\project\QuanLySach\QuanLySach\bin\Debug\CrystalDecisions.Windows.Forms.dll
+D:\QuanLyBanSach\project\QuanLySach\QuanLySach\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\QuanLyBanSach\project\QuanLySach\QuanLySach\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\QuanLyBanSach\project\QuanLySach\QuanLySach\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\QuanLyBanSach\project\QuanLySach\QuanLySach\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\QuanLyBanSach\project\QuanLySach\QuanLySach\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\QuanLyBanSach\project\QuanLySach\QuanLySach\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\QuanLyBanSach\project\QuanLySach\QuanLySach\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\QuanLyBanSach\project\QuanLySach\QuanLySach\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\QuanLyBanSach\project\QuanLySach\QuanLySach\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\QuanLyBanSach\project\QuanLySach\QuanLySach\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\QuanLyBanSach\project\QuanLySach\QuanLySach\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\QuanLyBanSach\project\QuanLySach\QuanLySach\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\QuanLyBanSach\project\QuanLySach\QuanLySach\bin\Debug\stdole.dll
+D:\QuanLyBanSach\project\QuanLySach\QuanLySach\obj\Debug\QuanLySach.FormInHoaDon.resources
+D:\QuanLyBanSach\project\QuanLySach\QuanLySach\obj\Debug\QuanLySach.csproj.CopyComplete
+D:\QuanLyBanSach\project\QuanLySach\QuanLySach\obj\Debug\QuanLySach.FormNhaCungCap.resources

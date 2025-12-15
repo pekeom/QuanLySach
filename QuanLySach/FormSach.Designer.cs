@@ -12,6 +12,7 @@
 
         private void InitializeComponent()
         {
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
             this.gbThongTin = new System.Windows.Forms.GroupBox();
             this.cmbLoaiSach = new System.Windows.Forms.ComboBox();
             this.label5 = new System.Windows.Forms.Label();
@@ -54,7 +55,7 @@
             this.gbThongTin.Controls.Add(this.btnXuatExcel);
             this.gbThongTin.Location = new System.Drawing.Point(0, 0);
             this.gbThongTin.Name = "gbThongTin";
-            this.gbThongTin.Size = new System.Drawing.Size(798, 150);
+            this.gbThongTin.Size = new System.Drawing.Size(1263, 150);
             this.gbThongTin.TabIndex = 0;
             this.gbThongTin.TabStop = false;
             this.gbThongTin.Text = "Thông tin sách";
@@ -65,7 +66,7 @@
             this.cmbLoaiSach.FormattingEnabled = true;
             this.cmbLoaiSach.Location = new System.Drawing.Point(480, 107);
             this.cmbLoaiSach.Name = "cmbLoaiSach";
-            this.cmbLoaiSach.Size = new System.Drawing.Size(150, 24);
+            this.cmbLoaiSach.Size = new System.Drawing.Size(150, 21);
             this.cmbLoaiSach.TabIndex = 0;
             // 
             // label5
@@ -73,7 +74,7 @@
             this.label5.AutoSize = true;
             this.label5.Location = new System.Drawing.Point(400, 110);
             this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(70, 16);
+            this.label5.Size = new System.Drawing.Size(58, 13);
             this.label5.TabIndex = 1;
             this.label5.Text = "Loại Sách:";
             // 
@@ -81,7 +82,7 @@
             // 
             this.txtGiaBan.Location = new System.Drawing.Point(480, 67);
             this.txtGiaBan.Name = "txtGiaBan";
-            this.txtGiaBan.Size = new System.Drawing.Size(150, 22);
+            this.txtGiaBan.Size = new System.Drawing.Size(150, 20);
             this.txtGiaBan.TabIndex = 2;
             // 
             // label4
@@ -89,7 +90,7 @@
             this.label4.AutoSize = true;
             this.label4.Location = new System.Drawing.Point(400, 70);
             this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(58, 16);
+            this.label4.Size = new System.Drawing.Size(49, 13);
             this.label4.TabIndex = 3;
             this.label4.Text = "Đơn Giá:";
             // 
@@ -97,7 +98,7 @@
             // 
             this.txtSoLuong.Location = new System.Drawing.Point(480, 27);
             this.txtSoLuong.Name = "txtSoLuong";
-            this.txtSoLuong.Size = new System.Drawing.Size(100, 22);
+            this.txtSoLuong.Size = new System.Drawing.Size(100, 20);
             this.txtSoLuong.TabIndex = 4;
             // 
             // label3
@@ -105,7 +106,7 @@
             this.label3.AutoSize = true;
             this.label3.Location = new System.Drawing.Point(400, 30);
             this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(67, 16);
+            this.label3.Size = new System.Drawing.Size(56, 13);
             this.label3.TabIndex = 5;
             this.label3.Text = "Số Lượng:";
             // 
@@ -113,7 +114,7 @@
             // 
             this.txtTacGia.Location = new System.Drawing.Point(100, 107);
             this.txtTacGia.Name = "txtTacGia";
-            this.txtTacGia.Size = new System.Drawing.Size(250, 22);
+            this.txtTacGia.Size = new System.Drawing.Size(250, 20);
             this.txtTacGia.TabIndex = 6;
             // 
             // label2
@@ -121,7 +122,7 @@
             this.label2.AutoSize = true;
             this.label2.Location = new System.Drawing.Point(20, 110);
             this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(58, 16);
+            this.label2.Size = new System.Drawing.Size(48, 13);
             this.label2.TabIndex = 7;
             this.label2.Text = "Tác Giả:";
             // 
@@ -129,7 +130,7 @@
             // 
             this.txtTenSach.Location = new System.Drawing.Point(100, 67);
             this.txtTenSach.Name = "txtTenSach";
-            this.txtTenSach.Size = new System.Drawing.Size(250, 22);
+            this.txtTenSach.Size = new System.Drawing.Size(250, 20);
             this.txtTenSach.TabIndex = 8;
             // 
             // label1
@@ -137,7 +138,7 @@
             this.label1.AutoSize = true;
             this.label1.Location = new System.Drawing.Point(20, 70);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(68, 16);
+            this.label1.Size = new System.Drawing.Size(57, 13);
             this.label1.TabIndex = 9;
             this.label1.Text = "Tên Sách:";
             // 
@@ -146,7 +147,7 @@
             this.txtMaSach.Location = new System.Drawing.Point(100, 27);
             this.txtMaSach.Name = "txtMaSach";
             this.txtMaSach.ReadOnly = true;
-            this.txtMaSach.Size = new System.Drawing.Size(100, 22);
+            this.txtMaSach.Size = new System.Drawing.Size(100, 20);
             this.txtMaSach.TabIndex = 10;
             // 
             // lblMa
@@ -154,7 +155,7 @@
             this.lblMa.AutoSize = true;
             this.lblMa.Location = new System.Drawing.Point(20, 30);
             this.lblMa.Name = "lblMa";
-            this.lblMa.Size = new System.Drawing.Size(63, 16);
+            this.lblMa.Size = new System.Drawing.Size(53, 13);
             this.lblMa.TabIndex = 11;
             this.lblMa.Text = "Mã Sách:";
             // 
@@ -172,13 +173,21 @@
             // dgvSach
             // 
             this.dgvSach.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dgvSach.Location = new System.Drawing.Point(0, 242);
+            dataGridViewCellStyle1.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle1.BackColor = System.Drawing.SystemColors.Window;
+            dataGridViewCellStyle1.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle1.ForeColor = System.Drawing.SystemColors.ControlText;
+            dataGridViewCellStyle1.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle1.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle1.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.dgvSach.DefaultCellStyle = dataGridViewCellStyle1;
+            this.dgvSach.Location = new System.Drawing.Point(4, 238);
             this.dgvSach.Name = "dgvSach";
             this.dgvSach.ReadOnly = true;
             this.dgvSach.RowHeadersWidth = 51;
             this.dgvSach.RowTemplate.Height = 24;
             this.dgvSach.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
-            this.dgvSach.Size = new System.Drawing.Size(798, 208);
+            this.dgvSach.Size = new System.Drawing.Size(1259, 282);
             this.dgvSach.TabIndex = 6;
             this.dgvSach.CellClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvSach_CellClick);
             // 
@@ -223,7 +232,7 @@
             this.labelTimKiem.AutoSize = true;
             this.labelTimKiem.Location = new System.Drawing.Point(12, 190);
             this.labelTimKiem.Name = "labelTimKiem";
-            this.labelTimKiem.Size = new System.Drawing.Size(118, 16);
+            this.labelTimKiem.Size = new System.Drawing.Size(96, 13);
             this.labelTimKiem.TabIndex = 1;
             this.labelTimKiem.Text = "Tìm kiếm tên sách:";
             // 
@@ -231,7 +240,7 @@
             // 
             this.txtTimKiem.Location = new System.Drawing.Point(140, 187);
             this.txtTimKiem.Name = "txtTimKiem";
-            this.txtTimKiem.Size = new System.Drawing.Size(250, 22);
+            this.txtTimKiem.Size = new System.Drawing.Size(250, 20);
             this.txtTimKiem.TabIndex = 0;
             this.txtTimKiem.TextChanged += new System.EventHandler(this.txtTimKiem_TextChanged);
             // 
@@ -239,7 +248,7 @@
             // 
             this.AutoSize = true;
             this.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
-            this.ClientSize = new System.Drawing.Size(798, 450);
+            this.ClientSize = new System.Drawing.Size(1275, 532);
             this.Controls.Add(this.txtTimKiem);
             this.Controls.Add(this.labelTimKiem);
             this.Controls.Add(this.btnLamMoi);

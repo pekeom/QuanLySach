@@ -124,5 +124,10 @@ namespace QuanLySach
         {
             OpenChildForm(new FormNhaCungCap(), sender);
         }
+
+        private void button3_Click(object sender, EventArgs e)
+        {
+            OpenChildForm(new FormHoaDon(), sender);
+        }
     }
 }

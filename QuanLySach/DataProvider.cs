@@ -11,7 +11,7 @@ namespace QuanLySach
 {
     internal class DataProvider
     {
-        private string strKetNoi = "Data Source=.;Initial Catalog=QuanLySach;Integrated Security=True";
+        private string strKetNoi = "Data Source=DESKTOP-8F8PNHD;Initial Catalog=QuanLySach;Integrated Security=True";
 
         // 1. Hàm lấy dữ liệu (Dùng cho SELECT để đổ vào DataGridView)
         public DataTable ExecuteQuery(string query)
